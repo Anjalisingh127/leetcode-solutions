@@ -1,37 +1,46 @@
 class Solution {
     public int maximumLength(String s) {
 
-        int n = s.length();
-        int maxLength = -1;
-
         Map<String, Integer> map = new HashMap<>();
 
-        for (int i = 0; i < n; i++) {
+        int n = s.length();
+        int i = 0;
 
-            for (int j = i; j < n; j++) {
+        while (i < n) {
 
-                boolean special = true;
+            char ch = s.charAt(i);
+            int count = 0;
 
-                for (int k = i + 1; k <= j; k++) {
-                    if (s.charAt(k) != s.charAt(i)) {
-                        special = false;
-                        break;
-                    }
-                }
+            while (i < n && s.charAt(i) == ch) {
+                count++;
+                i++;
+            }
 
-                if (special) {
+            for (int len = 1; len <= count; len++) {
 
-                    String sub = s.substring(i, j + 1);
+                String key = ch + "_" + len;
 
-                    map.put(sub, map.getOrDefault(sub, 0) + 1);
-
-                    if (map.get(sub) >= 3) {
-                        maxLength = Math.max(maxLength, sub.length());
-                    }
-                }
+                map.put(key, map.getOrDefault(key, 0)
+                              + (count - len + 1));
             }
         }
 
-        return maxLength;
+        int ans = -1;
+
+        for (Map.Entry<String, Integer> entry : map.entrySet()) {
+
+            if (entry.getValue() >= 3) {
+
+                String key = entry.getKey();
+
+                int len = Integer.parseInt(
+                    key.substring(key.indexOf('_') + 1)
+                );
+
+                ans = Math.max(ans, len);
+            }
+        }
+
+        return ans;
     }
 }
