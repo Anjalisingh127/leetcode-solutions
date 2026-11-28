@@ -24,24 +24,22 @@ class Solution {
 
         int[] count = new int[26];
 
-        for (int i = 0; i <= s.length() - len; i++) {
+        int n = s.length();
+        int consecutive = 0;
 
-            char ch = s.charAt(i);
+        for (int i = 0; i < n; i++) {
 
-            boolean special = true;
-
-            for (int j = i; j < i + len; j++) {
-
-                if (s.charAt(j) != ch) {
-                    special = false;
-                    break;
-                }
+            if (i > 0 && s.charAt(i) == s.charAt(i - 1)) {
+                consecutive++;
+            } else {
+                consecutive = 1;
             }
 
-            if (special) {
-                count[ch - 'a']++;
+            if (consecutive >= len) {
 
-                if (count[ch - 'a'] >= 3) {
+                count[s.charAt(i) - 'a']++;
+
+                if (count[s.charAt(i) - 'a'] >= 3) {
                     return true;
                 }
             }
