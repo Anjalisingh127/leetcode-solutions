@@ -1,46 +1,52 @@
 class Solution {
     public int maximumLength(String s) {
 
-        Map<String, Integer> map = new HashMap<>();
-
-        int n = s.length();
-        int i = 0;
-
-        while (i < n) {
-
-            char ch = s.charAt(i);
-            int count = 0;
-
-            while (i < n && s.charAt(i) == ch) {
-                count++;
-                i++;
-            }
-
-            for (int len = 1; len <= count; len++) {
-
-                String key = ch + "_" + len;
-
-                map.put(key, map.getOrDefault(key, 0)
-                              + (count - len + 1));
-            }
-        }
-
+        int left = 1;
+        int right = s.length();
         int ans = -1;
 
-        for (Map.Entry<String, Integer> entry : map.entrySet()) {
+        while (left <= right) {
 
-            if (entry.getValue() >= 3) {
+            int mid = left + (right - left) / 2;
 
-                String key = entry.getKey();
-
-                int len = Integer.parseInt(
-                    key.substring(key.indexOf('_') + 1)
-                );
-
-                ans = Math.max(ans, len);
+            if (check(s, mid)) {
+                ans = mid;
+                left = mid + 1;
+            } else {
+                right = mid - 1;
             }
         }
 
         return ans;
+    }
+
+    private boolean check(String s, int len) {
+
+        int[] count = new int[26];
+
+        for (int i = 0; i <= s.length() - len; i++) {
+
+            char ch = s.charAt(i);
+
+            boolean special = true;
+
+            for (int j = i; j < i + len; j++) {
+
+                if (s.charAt(j) != ch) {
+                    special = false;
+                    break;
+                }
+            }
+
+            if (special) {
+                count[ch - 'a']++;
+
+                if (count[ch - 'a'] >= 3) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
     }
 }
