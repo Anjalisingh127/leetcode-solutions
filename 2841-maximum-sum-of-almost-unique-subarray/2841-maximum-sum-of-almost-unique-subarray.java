@@ -1,43 +1,32 @@
 class Solution {
     public long maxSum(List<Integer> nums, int m, int k) {
 
-        int n = nums.size();
-
         Map<Integer, Integer> map = new HashMap<>();
 
         long sum = 0;
         long maxSum = 0;
 
-        for (int i = 0; i < k; i++) {
-            sum += nums.get(i);
-            map.put(nums.get(i),
-                    map.getOrDefault(nums.get(i), 0) + 1);
-        }
+        for (int i = 0; i < nums.size(); i++) {
 
-        if (map.size() >= m) {
-            maxSum = sum;
-        }
+            int num = nums.get(i);
+            sum += num;
 
-        for (int i = k; i < n; i++) {
+            map.put(num, map.getOrDefault(num, 0) + 1);
 
-            int outgoing = nums.get(i - k);
+            if (i >= k) {
 
-            sum -= outgoing;
+                int remove = nums.get(i - k);
 
-            map.put(outgoing, map.get(outgoing) - 1);
+                sum -= remove;
 
-            if (map.get(outgoing) == 0) {
-                map.remove(outgoing);
+                map.put(remove, map.get(remove) - 1);
+
+                if (map.get(remove) == 0) {
+                    map.remove(remove);
+                }
             }
 
-            int incoming = nums.get(i);
-
-            sum += incoming;
-
-            map.put(incoming,
-                    map.getOrDefault(incoming, 0) + 1);
-
-            if (map.size() >= m) {
+            if (i >= k - 1 && map.size() >= m) {
                 maxSum = Math.max(maxSum, sum);
             }
         }
