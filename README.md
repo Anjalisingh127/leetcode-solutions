@@ -118,6 +118,7 @@ leetcode-solutions/
 | [2555-maximize-win-from-two-segments](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2555-maximize-win-from-two-segments/) | Medium |
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
 | [2974-minimum-number-game](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3034-number-of-subarrays-that-match-a-pattern-i/) | Medium |
@@ -166,6 +167,7 @@ leetcode-solutions/
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2537-count-the-number-of-good-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -581,6 +583,7 @@ leetcode-solutions/
 | [2555-maximize-win-from-two-segments](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2555-maximize-win-from-two-segments/) | Medium |
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
