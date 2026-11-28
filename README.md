@@ -168,6 +168,7 @@ leetcode-solutions/
 | [2537-count-the-number-of-good-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -207,6 +208,7 @@ leetcode-solutions/
 | [1332-remove-palindromic-subsequences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1544-make-the-string-great](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -367,6 +369,7 @@ leetcode-solutions/
 | [0594-longest-harmonious-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0621-task-scheduler](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -469,6 +472,7 @@ leetcode-solutions/
 | [1346-check-if-n-and-its-double-exist](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2555-maximize-win-from-two-segments](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2555-maximize-win-from-two-segments/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -585,6 +589,7 @@ leetcode-solutions/
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
