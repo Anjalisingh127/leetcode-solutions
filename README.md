@@ -119,6 +119,7 @@ leetcode-solutions/
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
+| [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
 | [2974-minimum-number-game](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3034-number-of-subarrays-that-match-a-pattern-i/) | Medium |
@@ -168,6 +169,7 @@ leetcode-solutions/
 | [2537-count-the-number-of-good-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
+| [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 ## Union-Find
@@ -479,6 +481,7 @@ leetcode-solutions/
 | [0187-repeated-dna-sequences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [2401-longest-nice-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2401-longest-nice-subarray/) | Medium |
+| [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -552,6 +555,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0692-top-k-frequent-words](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [2261-k-divisible-elements-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2261-k-divisible-elements-subarrays/) | Medium |
+| [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Rolling Hash
 | Problem Name | Difficulty |
@@ -588,6 +592,7 @@ leetcode-solutions/
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
+| [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
