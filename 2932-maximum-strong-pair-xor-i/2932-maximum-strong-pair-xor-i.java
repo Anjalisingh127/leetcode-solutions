@@ -1,19 +1,57 @@
 class Solution {
-    public int maximumStrongPairXor(int[] nums) {
-        Arrays.sort(nums);
 
+    class TrieNode {
+        TrieNode[] child = new TrieNode[2];
+    }
+
+    TrieNode root = new TrieNode();
+
+    void insert(int num) {
+        TrieNode node = root;
+
+        for (int i = 30; i >= 0; i--) {
+            int bit = (num >> i) & 1;
+
+            if (node.child[bit] == null) {
+                node.child[bit] = new TrieNode();
+            }
+
+            node = node.child[bit];
+        }
+    }
+
+    int findMaxXor(int num) {
+        TrieNode node = root;
+        int xor = 0;
+
+        for (int i = 30; i >= 0; i--) {
+            int bit = (num >> i) & 1;
+            int opposite = 1 - bit;
+
+            if (node.child[opposite] != null) {
+                xor |= (1 << i);
+                node = node.child[opposite];
+            } else {
+                node = node.child[bit];
+            }
+        }
+
+        return xor;
+    }
+
+    public int maximumStrongPairXor(int[] nums) {
         int maxXor = 0;
 
-        for (int i = 0; i < nums.length; i++) {
-            for (int j = i; j < nums.length; j++) {
+        for (int x : nums) {
+            root = new TrieNode();
 
-                if (nums[j] - nums[i] > nums[i]) {
-                    break;
+            for (int y : nums) {
+                if (Math.abs(x - y) <= Math.min(x, y)) {
+                    insert(y);
                 }
-
-                int xor = nums[i] ^ nums[j];
-                maxXor = Math.max(maxXor, xor);
             }
+
+            maxXor = Math.max(maxXor, findMaxXor(x));
         }
 
         return maxXor;
