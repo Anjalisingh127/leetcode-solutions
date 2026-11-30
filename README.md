@@ -173,6 +173,7 @@ leetcode-solutions/
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2841-maximum-sum-of-almost-unique-subarray/) | Medium |
 | [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -215,6 +216,7 @@ leetcode-solutions/
 | [1544-make-the-string-great](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -604,6 +606,7 @@ leetcode-solutions/
 | [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
