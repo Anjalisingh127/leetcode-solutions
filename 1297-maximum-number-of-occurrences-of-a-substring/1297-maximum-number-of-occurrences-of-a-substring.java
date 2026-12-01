@@ -1,29 +1,47 @@
 class Solution {
     public int maxFreq(String s, int maxLetters, int minSize, int maxSize) {
 
+        HashMap<String, Integer> map = new HashMap<>();
+
+        int[] freq = new int[26];
+        int distinct = 0;
         int maxFrequency = 0;
 
-        for (int len = minSize; len <= maxSize; len++) {
+        int left = 0;
 
-            HashMap<String, Integer> map = new HashMap<>();
+        for (int right = 0; right < s.length(); right++) {
 
-            for (int i = 0; i <= s.length() - len; i++) {
+            int index = s.charAt(right) - 'a';
 
-                String sub = s.substring(i, i + len);
-
-                HashSet<Character> set = new HashSet<>();
-
-                for (int j = 0; j < sub.length(); j++) {
-                    set.add(sub.charAt(j));
-                }
-
-                if (set.size() <= maxLetters) {
-                    map.put(sub, map.getOrDefault(sub, 0) + 1);
-                }
+            if (freq[index] == 0) {
+                distinct++;
             }
 
-            for (int freq : map.values()) {
-                maxFrequency = Math.max(maxFrequency, freq);
+            freq[index]++;
+
+            if (right - left + 1 > minSize) {
+
+                int removeIndex = s.charAt(left) - 'a';
+
+                freq[removeIndex]--;
+
+                if (freq[removeIndex] == 0) {
+                    distinct--;
+                }
+
+                left++;
+            }
+
+            if (right - left + 1 == minSize &&
+                distinct <= maxLetters) {
+
+                String sub = s.substring(left, right + 1);
+
+                int count = map.getOrDefault(sub, 0) + 1;
+
+                map.put(sub, count);
+
+                maxFrequency = Math.max(maxFrequency, count);
             }
         }
 
