@@ -5,8 +5,7 @@ class Solution {
 
         int[] freq = new int[26];
         int distinct = 0;
-        int maxFrequency = 0;
-
+        int ans = 0;
         int left = 0;
 
         for (int right = 0; right < s.length(); right++) {
@@ -21,11 +20,11 @@ class Solution {
 
             if (right - left + 1 > minSize) {
 
-                int removeIndex = s.charAt(left) - 'a';
+                int remove = s.charAt(left) - 'a';
 
-                freq[removeIndex]--;
+                freq[remove]--;
 
-                if (freq[removeIndex] == 0) {
+                if (freq[remove] == 0) {
                     distinct--;
                 }
 
@@ -41,10 +40,10 @@ class Solution {
 
                 map.put(sub, count);
 
-                maxFrequency = Math.max(maxFrequency, count);
+                ans = Math.max(ans, count);
             }
         }
 
-        return maxFrequency;
+        return ans;
     }
 }
