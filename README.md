@@ -97,6 +97,7 @@ leetcode-solutions/
 | [0706-design-hashmap](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0706-design-hashmap/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0904-fruit-into-baskets](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0912-sort-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
@@ -363,6 +364,7 @@ leetcode-solutions/
 | [0659-split-array-into-consecutive-subsequences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0659-split-array-into-consecutive-subsequences/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0912-sort-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
@@ -411,6 +413,7 @@ leetcode-solutions/
 | [0523-continuous-subarray-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -490,6 +493,7 @@ leetcode-solutions/
 | [0658-find-k-closest-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1208-get-equal-substrings-within-budget](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -606,6 +610,7 @@ leetcode-solutions/
 | [0658-find-k-closest-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0904-fruit-into-baskets](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
@@ -651,6 +656,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -704,6 +710,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
