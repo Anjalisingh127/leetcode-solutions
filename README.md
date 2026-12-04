@@ -131,6 +131,7 @@ leetcode-solutions/
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -406,6 +407,7 @@ leetcode-solutions/
 | [0523-continuous-subarray-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -636,6 +638,7 @@ leetcode-solutions/
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -671,6 +674,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2261-k-divisible-elements-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2261-k-divisible-elements-subarrays/) | Medium |
+| [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -728,4 +732,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2762-continuous-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2762-continuous-subarrays/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 <!---LeetCode Topics End-->
