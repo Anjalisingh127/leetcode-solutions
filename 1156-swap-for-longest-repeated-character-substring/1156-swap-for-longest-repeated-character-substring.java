@@ -8,30 +8,38 @@ class Solution {
         }
 
         int ans = 0;
-        
-        for (char ch = 'a'; ch <= 'z'; ch++) {
+        int i = 0;
 
-            int left = 0;
-            int count = 0;
+        while (i < n) {
 
-            for (int right = 0; right < n; right++) {
+            int j = i;
 
-                if (text.charAt(right) == ch) {
-                    count++;
+            while (j < n && text.charAt(j) == text.charAt(i)) {
+                j++;
+            }
+
+            int len1 = j - i;
+
+            ans = Math.max(ans,
+                Math.min(len1 + 1, freq[text.charAt(i) - 'a']));
+
+            if (j + 1 < n && text.charAt(j) != text.charAt(i)
+                    && text.charAt(j + 1) == text.charAt(i)) {
+
+                int k = j + 1;
+
+                while (k < n && text.charAt(k) == text.charAt(i)) {
+                    k++;
                 }
 
-                while ((right - left + 1) - count > 1) {
-                    if (text.charAt(left) == ch) {
-                        count--;
-                    }
-                    left++;
-                }
-
-                int windowLength = right - left + 1;
+                int len2 = k - (j + 1);
 
                 ans = Math.max(ans,
-                    Math.min(windowLength, freq[ch - 'a']));
+                    Math.min(len1 + len2 + 1,
+                        freq[text.charAt(i) - 'a']));
             }
+
+            i = j;
         }
 
         return ans;
