@@ -85,6 +85,7 @@ leetcode-solutions/
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0524-longest-word-in-dictionary-through-deleting/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0561-array-partition](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0611-valid-triangle-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0611-valid-triangle-number/) | Medium |
@@ -243,6 +244,7 @@ leetcode-solutions/
 | [0321-create-maximum-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0321-create-maximum-number/) | Hard |
 | [0402-remove-k-digits](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0409-longest-palindrome](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
+| [0561-array-partition](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0611-valid-triangle-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0611-valid-triangle-number/) | Medium |
 | [0621-task-scheduler](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
@@ -269,6 +271,7 @@ leetcode-solutions/
 | [0522-longest-uncommon-subsequence-ii](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0522-longest-uncommon-subsequence-ii/) | Medium |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0524-longest-word-in-dictionary-through-deleting/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [0561-array-partition](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0611-valid-triangle-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0611-valid-triangle-number/) | Medium |
@@ -738,6 +741,7 @@ leetcode-solutions/
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0561-array-partition](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [0912-sort-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
