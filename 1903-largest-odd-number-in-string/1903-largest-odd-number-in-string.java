@@ -1,17 +1,16 @@
 class Solution {
     public String largestOddNumber(String num) {
+        StringBuilder sb = new StringBuilder();
         String ans = "";
 
         for (int i = 0; i < num.length(); i++) {
 
-            String sub = num.substring(0, i + 1);
+            sb.append(num.charAt(i));
 
-            int lastDigit = num.charAt(i) - '0';
+            int digit = num.charAt(i) - '0';
 
-            if (lastDigit % 2 != 0) {
-                if (sub.length() > ans.length()) {
-                    ans = sub;
-                }
+            if (digit % 2 != 0) {
+                ans = sb.toString();
             }
         }
 
