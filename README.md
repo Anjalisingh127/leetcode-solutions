@@ -235,6 +235,7 @@ leetcode-solutions/
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1544-make-the-string-great](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
+| [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -258,6 +259,7 @@ leetcode-solutions/
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -426,6 +428,7 @@ leetcode-solutions/
 | [0633-sum-of-square-numbers](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
