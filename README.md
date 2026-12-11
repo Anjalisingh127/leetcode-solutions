@@ -108,6 +108,7 @@ leetcode-solutions/
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1089-duplicate-zeros](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
@@ -257,6 +258,7 @@ leetcode-solutions/
 | [0976-largest-perimeter-triangle](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 | [1338-reduce-array-size-to-the-half](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -359,6 +361,7 @@ leetcode-solutions/
 | [0392-is-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 ## Divide and Conquer
@@ -473,6 +476,7 @@ leetcode-solutions/
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 | [1544-make-the-string-great](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 ## Design
 | Problem Name | Difficulty |
@@ -493,6 +497,7 @@ leetcode-solutions/
 | [0402-remove-k-digits](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -771,4 +776,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
+## Cartesian Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 <!---LeetCode Topics End-->
