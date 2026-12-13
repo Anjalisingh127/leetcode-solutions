@@ -3,27 +3,29 @@ class Solution {
 
         char[] digits = String.valueOf(num).toCharArray();
 
-        int max = num;
         int n = digits.length;
 
         for (int i = 0; i < n; i++) {
 
+            int maxIndex = i;
+
             for (int j = i + 1; j < n; j++) {
 
+                if (digits[j] >= digits[maxIndex]) {
+                    maxIndex = j;
+                }
+            }
+
+            if (digits[maxIndex] > digits[i]) {
+
                 char temp = digits[i];
-                digits[i] = digits[j];
-                digits[j] = temp;
+                digits[i] = digits[maxIndex];
+                digits[maxIndex] = temp;
 
-                int current = Integer.parseInt(new String(digits));
-
-                max = Math.max(max, current);
-
-                temp = digits[i];
-                digits[i] = digits[j];
-                digits[j] = temp;
+                break;
             }
         }
 
-        return max;
+        return Integer.parseInt(new String(digits));
     }
 }
