@@ -76,6 +76,7 @@ leetcode-solutions/
 | [0283-move-zeroes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0321-create-maximum-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0321-create-maximum-number/) | Hard |
+| [0334-increasing-triplet-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
@@ -247,6 +248,7 @@ leetcode-solutions/
 | [0179-largest-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0179-largest-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0321-create-maximum-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0321-create-maximum-number/) | Hard |
+| [0334-increasing-triplet-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0402-remove-k-digits](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0409-longest-palindrome](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0561-array-partition](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
@@ -780,4 +782,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 <!---LeetCode Topics End-->
