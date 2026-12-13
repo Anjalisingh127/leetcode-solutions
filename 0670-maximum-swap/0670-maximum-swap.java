@@ -5,27 +5,29 @@ class Solution {
 
         int n = digits.length;
 
+        int[] last = new int[10];
+
+        for (int i = 0; i < n; i++) {
+            last[digits[i] - '0'] = i;
+        }
+
         for (int i = 0; i < n; i++) {
 
-            int maxIndex = i;
+            int current = digits[i] - '0';
+            
+            for (int d = 9; d > current; d--) {
 
-            for (int j = i + 1; j < n; j++) {
+                if (last[d] > i) {
 
-                if (digits[j] >= digits[maxIndex]) {
-                    maxIndex = j;
+                    char temp = digits[i];
+                    digits[i] = digits[last[d]];
+                    digits[last[d]] = temp;
+
+                    return Integer.parseInt(new String(digits));
                 }
-            }
-
-            if (digits[maxIndex] > digits[i]) {
-
-                char temp = digits[i];
-                digits[i] = digits[maxIndex];
-                digits[maxIndex] = temp;
-
-                break;
             }
         }
 
-        return Integer.parseInt(new String(digits));
+        return num;
     }
 }
