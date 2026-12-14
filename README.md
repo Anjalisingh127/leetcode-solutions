@@ -140,6 +140,7 @@ leetcode-solutions/
 | [3364-minimum-positive-sum-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,6 +194,7 @@ leetcode-solutions/
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -269,6 +271,7 @@ leetcode-solutions/
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -310,6 +313,7 @@ leetcode-solutions/
 | [2500-delete-greatest-value-in-each-row](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2974-minimum-number-game](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2974-minimum-number-game/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
