@@ -1,28 +1,26 @@
 class Solution {
     public String maximumOddBinaryNumber(String s) {
         int ones = 0;
-        int zeros = 0;
+        int n = s.length();
 
-        for (char ch : s.toCharArray()) {
-            if (ch == '1') {
+        for (int i = 0; i < n; i++) {
+            if (s.charAt(i) == '1') {
                 ones++;
-            } else {
-                zeros++;
             }
         }
 
-        StringBuilder ans = new StringBuilder();
+        char[] ans = new char[n];
 
         for (int i = 0; i < ones - 1; i++) {
-            ans.append('1');
+            ans[i] = '1';
         }
 
-        for (int i = 0; i < zeros; i++) {
-            ans.append('0');
+        for (int i = ones - 1; i < n - 1; i++) {
+            ans[i] = '0';
         }
 
-        ans.append('1');
+        ans[n - 1] = '1';
 
-        return ans.toString();
+        return new String(ans);
     }
 }
