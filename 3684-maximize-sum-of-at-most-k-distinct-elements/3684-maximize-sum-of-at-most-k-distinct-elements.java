@@ -1,29 +1,23 @@
 class Solution {
     public int[] maxKDistinct(int[] nums, int k) {
-        int n = nums.length;
 
-        Arrays.sort(nums);
+        HashSet<Integer> set = new HashSet<>();
 
-        int[] temp = new int[k];
-        int count = 0;
-
-        for (int i = n - 1; i >= 0 && count < k; i--) {
-
-            boolean found = false;
-
-            for (int j = 0; j < count; j++) {
-                if (temp[j] == nums[i]) {
-                    found = true;
-                    break;
-                }
-            }
-
-            if (!found) {
-                temp[count] = nums[i];
-                count++;
-            }
+        for (int num : nums) {
+            set.add(num);
         }
 
-        return Arrays.copyOf(temp, count);
+        Integer[] arr = set.toArray(new Integer[0]);
+
+        Arrays.sort(arr, Collections.reverseOrder());
+
+        int size = Math.min(k, arr.length);
+        int[] ans = new int[size];
+
+        for (int i = 0; i < size; i++) {
+            ans[i] = arr[i];
+        }
+
+        return ans;
     }
 }
