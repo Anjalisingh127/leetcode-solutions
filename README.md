@@ -238,6 +238,7 @@ leetcode-solutions/
 | [1544-make-the-string-great](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -267,6 +268,7 @@ leetcode-solutions/
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -439,6 +441,7 @@ leetcode-solutions/
 | [1248-count-number-of-nice-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
