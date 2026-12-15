@@ -1,10 +1,8 @@
 class Solution {
     public int minimumMoves(String s) {
-        int n = s.length();
         int moves = 0;
 
-        for (int i = 0; i < n; i++) {
-
+        for (int i = 0; i < s.length(); i++) {
             if (s.charAt(i) == 'X') {
                 moves++;
                 i += 2;
