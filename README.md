@@ -242,6 +242,7 @@ leetcode-solutions/
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2027-minimum-moves-to-convert-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2027-minimum-moves-to-convert-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
@@ -272,6 +273,7 @@ leetcode-solutions/
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2027-minimum-moves-to-convert-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2027-minimum-moves-to-convert-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
@@ -724,6 +726,7 @@ leetcode-solutions/
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2261-k-divisible-elements-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2261-k-divisible-elements-subarrays/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Z Algorithm
