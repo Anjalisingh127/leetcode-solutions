@@ -7,13 +7,10 @@ class Solution {
 
         money -= children;
 
-        int count = 0;
+        int count = Math.min(money / 7, children);
 
-        while (money >= 7 && children > 0) {
-            money -= 7;
-            children--;
-            count++;
-        }
+        money -= count * 7;
+        children -= count;
 
         if (children == 0 && money > 0) {
             count--;
