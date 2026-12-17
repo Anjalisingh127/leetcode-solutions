@@ -1,29 +1,28 @@
 class Solution {
     public int distMoney(int money, int children) {
 
-        for (int count = children; count >= 0; count--) {
-
-            int remainingChildren = children - count;
-            int remainingMoney = money - (count * 8);
-
-            if (remainingMoney < remainingChildren) {
-                continue;
-            }
-
-            if (remainingChildren == 0) {
-                if (remainingMoney == 0) {
-                    return count;
-                }
-                continue;
-            }
-
-            if (remainingChildren == 1 && remainingMoney == 4) {
-                continue;
-            }
-
-            return count;
+        if (money < children) {
+            return -1;
         }
 
-        return -1;
+        money -= children;
+
+        int count = 0;
+
+        while (money >= 7 && children > 0) {
+            money -= 7;
+            children--;
+            count++;
+        }
+
+        if (children == 0 && money > 0) {
+            count--;
+        }
+
+        if (children == 1 && money == 3) {
+            count--;
+        }
+
+        return count;
     }
 }
