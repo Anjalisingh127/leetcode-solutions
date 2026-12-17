@@ -1,21 +1,16 @@
 class Solution {
     public int balancedStringSplit(String s) {
         int balance = 0;
-        int count = 0;
+        int result = 0;
 
-        for (int i = 0; i < s.length(); i++) {
-
-            if (s.charAt(i) == 'L') {
-                balance++;
-            } else {
-                balance--;
-            }
+        for (char c : s.toCharArray()) {
+            balance += (c == 'L') ? 1 : -1;
 
             if (balance == 0) {
-                count++;
+                result++;
             }
         }
 
-        return count;
+        return result;
     }
 }
