@@ -280,6 +280,7 @@ leetcode-solutions/
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [2591-distribute-money-to-maximum-children](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Sorting
@@ -457,6 +458,7 @@ leetcode-solutions/
 | [1248-count-number-of-nice-subarrays](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [2591-distribute-money-to-maximum-children](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Prefix Sum
