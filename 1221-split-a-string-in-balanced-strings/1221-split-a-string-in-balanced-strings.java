@@ -1,27 +1,18 @@
 class Solution {
     public int balancedStringSplit(String s) {
+        int balance = 0;
         int count = 0;
-        int n = s.length();
 
-        int start = 0;
+        for (int i = 0; i < s.length(); i++) {
 
-        while (start < n) {
-            int L = 0;
-            int R = 0;
+            if (s.charAt(i) == 'L') {
+                balance++;
+            } else {
+                balance--;
+            }
 
-            for (int end = start; end < n; end++) {
-
-                if (s.charAt(end) == 'L') {
-                    L++;
-                } else {
-                    R++;
-                }
-
-                if (L == R) {
-                    count++;
-                    start = end + 1;
-                    break;
-                }
+            if (balance == 0) {
+                count++;
             }
         }
 
