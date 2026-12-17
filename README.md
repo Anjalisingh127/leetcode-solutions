@@ -235,6 +235,7 @@ leetcode-solutions/
 | [1021-remove-outermost-parentheses](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1156-swap-for-longest-repeated-character-substring/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1297-maximum-number-of-occurrences-of-a-substring/) | Medium |
 | [1332-remove-palindromic-subsequences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
@@ -271,6 +272,7 @@ leetcode-solutions/
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -435,6 +437,7 @@ leetcode-solutions/
 | [0594-longest-harmonious-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0621-task-scheduler](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
