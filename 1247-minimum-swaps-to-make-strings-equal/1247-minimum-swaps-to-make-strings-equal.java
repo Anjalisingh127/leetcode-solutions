@@ -16,6 +16,6 @@ class Solution {
             return -1;
         }
 
-        return (xy / 2) + (yx / 2) + 2 * (xy % 2);
+        return (xy + 1) / 2 + (yx + 1) / 2;
     }
 }
