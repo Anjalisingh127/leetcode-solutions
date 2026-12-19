@@ -1,49 +1,47 @@
 class Solution {
-
-    int[][] dp;
-    int[] prefix;
-
     public int splitArray(int[] nums, int k) {
 
-        int n = nums.length;
+        long low = 0;
+        long high = 0;
 
-        dp = new int[n][k + 1];
-        prefix = new int[n + 1];
-
-        for (int i = 0; i < n; i++) {
-            prefix[i + 1] = prefix[i] + nums[i];
+        for (int num : nums) {
+            low = Math.max(low, num);
+            high += num;
         }
 
-        for (int[] row : dp) {
-            Arrays.fill(row, -1);
+        while (low < high) {
+
+            long mid = low + (high - low) / 2;
+
+            if (canSplit(nums, k, mid)) {
+                high = mid;
+            } else {
+                low = mid + 1;
+            }
         }
 
-        return solve(nums, 0, k);
+        return (int) low;
     }
 
-    private int solve(int[] nums, int start, int k) {
+    private boolean canSplit(int[] nums, int k, long maxSum) {
 
-        if (k == 1) {
-            return prefix[nums.length] - prefix[start];
+        int parts = 1;
+        long sum = 0;
+
+        for (int num : nums) {
+
+            if (sum + num > maxSum) {
+                parts++;
+                sum = num;
+            } else {
+                sum += num;
+            }
+
+            if (parts > k) {
+                return false;
+            }
         }
 
-        if (dp[start][k] != -1) {
-            return dp[start][k];
-        }
-
-        int minMax = Integer.MAX_VALUE;
-
-        for (int i = start; i <= nums.length - k; i++) {
-
-            int currentSum = prefix[i + 1] - prefix[start];
-
-            int remaining = solve(nums, i + 1, k - 1);
-
-            int currentMax = Math.max(currentSum, remaining);
-
-            minMax = Math.min(minMax, currentMax);
-        }
-
-        return dp[start][k] = minMax;
+        return true;
     }
 }
