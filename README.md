@@ -260,6 +260,7 @@ leetcode-solutions/
 | [0316-remove-duplicate-letters](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0321-create-maximum-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0321-create-maximum-number/) | Hard |
 | [0334-increasing-triplet-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0397-integer-replacement](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0402-remove-k-digits](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0409-longest-palindrome](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0561-array-partition](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
@@ -386,6 +387,7 @@ leetcode-solutions/
 | [0241-different-ways-to-add-parentheses](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0264-ugly-number-ii/) | Medium |
 | [0392-is-subsequence](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
+| [0397-integer-replacement](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
@@ -575,6 +577,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0397-integer-replacement](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0397-integer-replacement/) | Medium |
 | [2401-longest-nice-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2401-longest-nice-subarray/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [2932-maximum-strong-pair-xor-i](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
@@ -737,6 +740,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0397-integer-replacement](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0397-integer-replacement/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
