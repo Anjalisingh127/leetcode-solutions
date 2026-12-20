@@ -1,19 +1,19 @@
 class Solution {
     public int maximumUnits(int[][] boxTypes, int truckSize) {
 
-        Arrays.sort(boxTypes, (a, b) -> b[1] - a[1]);
+        int[] buckets = new int[1001];
+
+        for (int[] box : boxTypes) {
+            buckets[box[1]] += box[0];
+        }
 
         int totalUnits = 0;
 
-        for (int i = 0; i < boxTypes.length; i++) {
+        for (int units = 1000; units >= 1 && truckSize > 0; units--) {
 
-            if (truckSize == 0) {
-                break;
-            }
+            int boxes = Math.min(buckets[units], truckSize);
 
-            int boxes = Math.min(boxTypes[i][0], truckSize);
-
-            totalUnits += boxes * boxTypes[i][1];
+            totalUnits += boxes * units;
 
             truckSize -= boxes;
         }
