@@ -18,12 +18,10 @@ class Solution {
             int start = interval[0];
             int end = interval[1];
 
-            // Already contains two selected numbers
             if (secondLast >= start) {
                 continue;
             }
 
-            // Contains only one selected number
             else if (last >= start) {
 
                 secondLast = last;
@@ -32,7 +30,6 @@ class Solution {
                 count++;
             }
 
-            // Contains no selected numbers
             else {
 
                 secondLast = end - 1;
