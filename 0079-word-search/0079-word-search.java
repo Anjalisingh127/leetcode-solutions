@@ -3,12 +3,17 @@ class Solution {
 
         int m = board.length;
         int n = board[0].length;
+        int L = word.length();
+
+        if (L > m * n) {
+            return false;
+        }
 
         int[] freq = new int[128];
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                freq[board[i][j]]++;
+        for (char[] row : board) {
+            for (char c : row) {
+                freq[c]++;
             }
         }
 
@@ -22,17 +27,19 @@ class Solution {
             }
         }
 
-        if (freq[word.charAt(0)] > freq[word.length() - 1]) {
-            word = new StringBuilder(word).reverse().toString();
+        if (freq[word.charAt(0)] >
+            freq[word.charAt(L - 1)]) {
+
+            word = new StringBuilder(word)
+                    .reverse().toString();
         }
 
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
 
-                if (board[i][j] == word.charAt(0)) {
-                    if (dfs(board, word, i, j, 0)) {
-                        return true;
-                    }
+                if (board[i][j] == word.charAt(0) &&
+                    dfs(board, word, i, j, 0)) {
+                    return true;
                 }
             }
         }
@@ -48,7 +55,8 @@ class Solution {
         }
 
         if (i < 0 || j < 0 ||
-            i >= board.length || j >= board[0].length ||
+            i >= board.length ||
+            j >= board[0].length ||
             board[i][j] != word.charAt(index)) {
             return false;
         }
