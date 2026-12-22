@@ -14,7 +14,10 @@
  * }
  */
 
+
 class Solution {
+
+    TreeNode prev = null;
 
     public boolean isValidBST(TreeNode root) {
 
@@ -22,39 +25,16 @@ class Solution {
             return true;
         }
 
-        if (root.left != null &&
-            findMax(root.left) >= root.val) {
+        if (!isValidBST(root.left)) {
             return false;
         }
 
-        if (root.right != null &&
-            findMin(root.right) <= root.val) {
+        if (prev != null && root.val <= prev.val) {
             return false;
         }
 
-        return isValidBST(root.left) &&
-               isValidBST(root.right);
-    }
+        prev = root;
 
-    private int findMax(TreeNode root) {
-
-        if (root == null) {
-            return Integer.MIN_VALUE;
-        }
-
-        return Math.max(root.val,
-               Math.max(findMax(root.left),
-                        findMax(root.right)));
-    }
-
-    private int findMin(TreeNode root) {
-
-        if (root == null) {
-            return Integer.MAX_VALUE;
-        }
-
-        return Math.min(root.val,
-               Math.min(findMin(root.left),
-                        findMin(root.right)));
+        return isValidBST(root.right);
     }
 }
