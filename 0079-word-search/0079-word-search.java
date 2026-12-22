@@ -1,12 +1,38 @@
 class Solution {
     public boolean exist(char[][] board, String word) {
+
         int m = board.length;
         int n = board[0].length;
 
+        int[] freq = new int[128];
+
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
-                if (dfs(board, word, i, j, 0)) {
-                    return true;
+                freq[board[i][j]]++;
+            }
+        }
+
+        int[] required = new int[128];
+
+        for (char c : word.toCharArray()) {
+            required[c]++;
+
+            if (required[c] > freq[c]) {
+                return false;
+            }
+        }
+
+        if (freq[word.charAt(0)] > freq[word.length() - 1]) {
+            word = new StringBuilder(word).reverse().toString();
+        }
+
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+
+                if (board[i][j] == word.charAt(0)) {
+                    if (dfs(board, word, i, j, 0)) {
+                        return true;
+                    }
                 }
             }
         }
@@ -28,7 +54,6 @@ class Solution {
         }
 
         char temp = board[i][j];
-
         board[i][j] = '#';
 
         boolean found =
