@@ -28,16 +28,25 @@ class Solution {
             return null;
         }
 
-        if (root.left != null) {
-            root.left.next = root.right;
-        }
+        Node leftmost = root;
 
-        if (root.right != null && root.next != null) {
-            root.right.next = root.next.left;
-        }
+        while (leftmost.left != null) {
 
-        connect(root.left);
-        connect(root.right);
+            Node curr = leftmost;
+
+            while (curr != null) {
+
+                curr.left.next = curr.right;
+
+                if (curr.next != null) {
+                    curr.right.next = curr.next.left;
+                }
+
+                curr = curr.next;
+            }
+
+            leftmost = leftmost.left;
+        }
 
         return root;
     }
