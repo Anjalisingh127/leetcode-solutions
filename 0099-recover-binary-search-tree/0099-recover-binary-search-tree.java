@@ -15,40 +15,39 @@
  */
 
 class Solution {
-    List<Integer> values = new ArrayList<>();
-    int index = 0;
+
+    TreeNode first = null;
+    TreeNode second = null;
+    TreeNode prev = null;
 
     public void recoverTree(TreeNode root) {
 
         inorder(root);
 
-        Collections.sort(values);
-
-        index = 0;
-        replace(root);
+        int temp = first.val;
+        first.val = second.val;
+        second.val = temp;
     }
 
     private void inorder(TreeNode root) {
+
         if (root == null) {
             return;
         }
 
         inorder(root.left);
 
-        values.add(root.val);
+        if (prev != null && prev.val > root.val) {
 
-        inorder(root.right);
-    }
+            if (first == null) {
+                first = prev;
+            }
 
-    private void replace(TreeNode root) {
-        if (root == null) {
-            return;
+            second = root;
         }
 
-        replace(root.left);
+        prev = root;
 
-        root.val = values.get(index++);
-
-        replace(root.right);
+        inorder(root.right);
     }
 }
