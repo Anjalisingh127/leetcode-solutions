@@ -28,33 +28,16 @@ class Solution {
             return null;
         }
 
-        Queue<Node> queue = new LinkedList<>();
-
-        queue.offer(root);
-
-        while (!queue.isEmpty()) {
-
-            int size = queue.size();
-
-            for (int i = 0; i < size; i++) {
-
-                Node curr = queue.poll();
-
-                if (i < size - 1) {
-                    curr.next = queue.peek();
-                } else {
-                    curr.next = null;
-                }
-
-                if (curr.left != null) {
-                    queue.offer(curr.left);
-                }
-
-                if (curr.right != null) {
-                    queue.offer(curr.right);
-                }
-            }
+        if (root.left != null) {
+            root.left.next = root.right;
         }
+
+        if (root.right != null && root.next != null) {
+            root.right.next = root.next.left;
+        }
+
+        connect(root.left);
+        connect(root.right);
 
         return root;
     }
