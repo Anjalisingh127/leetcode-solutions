@@ -1,33 +1,27 @@
 class Solution {
     public boolean validateBinaryTreeNodes(int n, int[] leftChild, int[] rightChild) {
 
-        int[] parent = new int[n];
-        Arrays.fill(parent, -1);
+        int[] indegree = new int[n];
 
         for (int i = 0; i < n; i++) {
 
-            int left = leftChild[i];
-            int right = rightChild[i];
-
-            if (left != -1) {
-                if (parent[left] != -1) {
+            if (leftChild[i] != -1) {
+                if (++indegree[leftChild[i]] > 1) {
                     return false;
                 }
-                parent[left] = i;
             }
 
-            if (right != -1) {
-                if (parent[right] != -1) {
+            if (rightChild[i] != -1) {
+                if (++indegree[rightChild[i]] > 1) {
                     return false;
                 }
-                parent[right] = i;
             }
         }
 
         int root = -1;
 
         for (int i = 0; i < n; i++) {
-            if (parent[i] == -1) {
+            if (indegree[i] == 0) {
                 if (root != -1) {
                     return false;
                 }
@@ -39,41 +33,22 @@ class Solution {
             return false;
         }
 
-        Queue<Integer> queue = new LinkedList<>();
         boolean[] visited = new boolean[n];
 
-        queue.offer(root);
-        visited[root] = true;
+        return dfs(root, leftChild, rightChild, visited) == n;
+    }
 
-        int count = 0;
+    private int dfs(int node, int[] leftChild,
+                    int[] rightChild, boolean[] visited) {
 
-        while (!queue.isEmpty()) {
-
-            int node = queue.poll();
-            count++;
-
-            int left = leftChild[node];
-            int right = rightChild[node];
-
-            if (left != -1) {
-                if (visited[left]) {
-                    return false;
-                }
-
-                visited[left] = true;
-                queue.offer(left);
-            }
-
-            if (right != -1) {
-                if (visited[right]) {
-                    return false;
-                }
-
-                visited[right] = true;
-                queue.offer(right);
-            }
+        if (node == -1 || visited[node]) {
+            return 0;
         }
 
-        return count == n;
+        visited[node] = true;
+
+        return 1
+            + dfs(leftChild[node], leftChild, rightChild, visited)
+            + dfs(rightChild[node], leftChild, rightChild, visited);
     }
 }
