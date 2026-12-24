@@ -14,32 +14,30 @@
  * }
  */
 
+
 class Solution {
+    int sum = 0;
+
     public int sumNumbers(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        dfs(root, "", list);
-
-        int sum = 0;
-        for (int num : list) {
-            sum += num;
-        }
-
+        StringBuilder path = new StringBuilder();
+        dfs(root, path);
         return sum;
     }
 
-    private void dfs(TreeNode root, String path, List<Integer> list) {
+    private void dfs(TreeNode root, StringBuilder path) {
         if (root == null) {
             return;
         }
 
-        path += root.val;
+        path.append(root.val);
 
         if (root.left == null && root.right == null) {
-            list.add(Integer.parseInt(path));
-            return;
+            sum += Integer.parseInt(path.toString());
+        } else {
+            dfs(root.left, path);
+            dfs(root.right, path);
         }
 
-        dfs(root.left, path, list);
-        dfs(root.right, path, list);
+        path.deleteCharAt(path.length() - 1);
     }
 }
