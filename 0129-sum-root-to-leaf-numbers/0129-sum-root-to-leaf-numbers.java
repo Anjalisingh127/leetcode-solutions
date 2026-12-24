@@ -16,28 +16,22 @@
 
 
 class Solution {
-    int sum = 0;
-
     public int sumNumbers(TreeNode root) {
-        StringBuilder path = new StringBuilder();
-        dfs(root, path);
-        return sum;
+        return dfs(root, 0);
     }
 
-    private void dfs(TreeNode root, StringBuilder path) {
+    private int dfs(TreeNode root, int current) {
         if (root == null) {
-            return;
+            return 0;
         }
 
-        path.append(root.val);
+        current = current * 10 + root.val;
 
         if (root.left == null && root.right == null) {
-            sum += Integer.parseInt(path.toString());
-        } else {
-            dfs(root.left, path);
-            dfs(root.right, path);
+            return current;
         }
 
-        path.deleteCharAt(path.length() - 1);
+        return dfs(root.left, current) +
+               dfs(root.right, current);
     }
 }
