@@ -39,23 +39,41 @@ class Solution {
             return false;
         }
 
+        Queue<Integer> queue = new LinkedList<>();
         boolean[] visited = new boolean[n];
 
-        return dfs(root, leftChild, rightChild, visited) == n;
-    }
+        queue.offer(root);
+        visited[root] = true;
 
-    private int dfs(int node, int[] leftChild,
-                    int[] rightChild, boolean[] visited) {
+        int count = 0;
 
-        if (node == -1 || visited[node]) {
-            return 0;
+        while (!queue.isEmpty()) {
+
+            int node = queue.poll();
+            count++;
+
+            int left = leftChild[node];
+            int right = rightChild[node];
+
+            if (left != -1) {
+                if (visited[left]) {
+                    return false;
+                }
+
+                visited[left] = true;
+                queue.offer(left);
+            }
+
+            if (right != -1) {
+                if (visited[right]) {
+                    return false;
+                }
+
+                visited[right] = true;
+                queue.offer(right);
+            }
         }
 
-        visited[node] = true;
-
-        int left = dfs(leftChild[node], leftChild, rightChild, visited);
-        int right = dfs(rightChild[node], leftChild, rightChild, visited);
-
-        return 1 + left + right;
+        return count == n;
     }
 }
