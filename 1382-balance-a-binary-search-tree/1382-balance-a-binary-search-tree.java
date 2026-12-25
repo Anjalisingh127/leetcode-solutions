@@ -18,27 +18,28 @@ class Solution {
 
     public TreeNode balanceBST(TreeNode root) {
 
-        List<Integer> list = new ArrayList<>();
+        List<TreeNode> nodes = new ArrayList<>();
 
-        inorder(root, list);
-        
-        return buildTree(list, 0, list.size() - 1);
+        inorder(root, nodes);
+
+        return buildTree(nodes, 0, nodes.size() - 1);
     }
 
-    private void inorder(TreeNode root, List<Integer> list) {
+    private void inorder(TreeNode root, List<TreeNode> nodes) {
 
         if (root == null) {
             return;
         }
 
-        inorder(root.left, list);
+        inorder(root.left, nodes);
 
-        list.add(root.val);
+        nodes.add(root);
 
-        inorder(root.right, list);
+        inorder(root.right, nodes);
     }
 
-    private TreeNode buildTree(List<Integer> list, int left, int right) {
+    private TreeNode buildTree(List<TreeNode> nodes,
+                               int left, int right) {
 
         if (left > right) {
             return null;
@@ -46,11 +47,11 @@ class Solution {
 
         int mid = left + (right - left) / 2;
 
-        TreeNode root = new TreeNode(list.get(mid));
+        TreeNode root = nodes.get(mid);
 
-        root.left = buildTree(list, left, mid - 1);
+        root.left = buildTree(nodes, left, mid - 1);
 
-        root.right = buildTree(list, mid + 1, right);
+        root.right = buildTree(nodes, mid + 1, right);
 
         return root;
     }
