@@ -289,6 +289,7 @@ leetcode-solutions/
 | [1221-split-a-string-in-balanced-strings](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1247-minimum-swaps-to-make-strings-equal/) | Medium |
 | [1338-reduce-array-size-to-the-half](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -418,6 +419,7 @@ leetcode-solutions/
 | [0347-top-k-frequent-elements](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0912-sort-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -624,6 +626,7 @@ leetcode-solutions/
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -639,6 +642,7 @@ leetcode-solutions/
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -661,6 +665,7 @@ leetcode-solutions/
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -763,6 +768,7 @@ leetcode-solutions/
 | [0099-recover-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
