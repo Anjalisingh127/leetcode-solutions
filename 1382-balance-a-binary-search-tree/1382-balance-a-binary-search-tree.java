@@ -18,41 +18,66 @@ class Solution {
 
     public TreeNode balanceBST(TreeNode root) {
 
-        List<TreeNode> nodes = new ArrayList<>();
+        TreeNode dummy = new TreeNode(0);
+        dummy.right = root;
 
-        inorder(root, nodes);
+        TreeNode tail = dummy;
+        TreeNode rest = tail.right;
 
-        return buildTree(nodes, 0, nodes.size() - 1);
-    }
+        int n = 0;
 
-    private void inorder(TreeNode root, List<TreeNode> nodes) {
+        while (rest != null) {
 
-        if (root == null) {
-            return;
+            if (rest.left != null) {
+
+                TreeNode temp = rest.left;
+
+                rest.left = temp.right;
+                temp.right = rest;
+
+                tail.right = temp;
+
+                rest = temp;
+            } 
+            else {
+
+                n++;
+                tail = rest;
+                rest = rest.right;
+            }
         }
 
-        inorder(root.left, nodes);
+        int m = Integer.highestOneBit(n + 1) - 1;
 
-        nodes.add(root);
+        compress(dummy, n - m);
 
-        inorder(root.right, nodes);
-    }
-
-    private TreeNode buildTree(List<TreeNode> nodes,
-                               int left, int right) {
-
-        if (left > right) {
-            return null;
+        while (m > 1) {
+            m /= 2;
+            compress(dummy, m);
         }
 
-        int mid = left + (right - left) / 2;
+        return dummy.right;
+    }
 
-        TreeNode root = nodes.get(mid);
+    private void compress(TreeNode dummy, int count) {
 
-        root.left = buildTree(nodes, left, mid - 1);
+        TreeNode scanner = dummy;
 
-        root.right = buildTree(nodes, mid + 1, right);
+        for (int i = 0; i < count; i++) {
 
-        return root;
+            TreeNode child = scanner.right;
+
+            if (child == null || child.right == null) {
+                return;
+            }
+
+            TreeNode grandChild = child.right;
+
+            scanner.right = grandChild;
+            child.right = grandChild.left;
+            grandChild.left = child;
+
+            scanner = grandChild;
+        }
     }
 }
