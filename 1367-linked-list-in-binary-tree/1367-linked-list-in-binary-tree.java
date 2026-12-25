@@ -28,15 +28,11 @@ class Solution {
 
     public boolean isSubPath(ListNode head, TreeNode root) {
 
-        if (head == null) {
-            return true;
-        }
-
         if (root == null) {
             return false;
         }
 
-        if (check(head, root)) {
+        if (root.val == head.val && match(head, root)) {
             return true;
         }
 
@@ -44,21 +40,17 @@ class Solution {
                isSubPath(head, root.right);
     }
 
-    private boolean check(ListNode head, TreeNode root) {
+    private boolean match(ListNode head, TreeNode root) {
 
         if (head == null) {
             return true;
         }
 
-        if (root == null) {
+        if (root == null || head.val != root.val) {
             return false;
         }
 
-        if (head.val != root.val) {
-            return false;
-        }
-
-        return check(head.next, root.left) ||
-               check(head.next, root.right);
+        return match(head.next, root.left) ||
+               match(head.next, root.right);
     }
 }
