@@ -641,6 +641,7 @@ leetcode-solutions/
 | [0144-binary-tree-preorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
@@ -883,9 +884,15 @@ leetcode-solutions/
 | ------- | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
 <!---LeetCode Topics End-->
