@@ -622,6 +622,7 @@ leetcode-solutions/
 | [0144-binary-tree-preorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
@@ -639,6 +640,7 @@ leetcode-solutions/
 | [0129-sum-root-to-leaf-numbers](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
@@ -661,6 +663,7 @@ leetcode-solutions/
 | [0144-binary-tree-preorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
@@ -879,6 +882,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
