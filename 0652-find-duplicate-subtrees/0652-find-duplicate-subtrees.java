@@ -13,33 +13,42 @@
  *     }
  * }
  */
-class Solution {
+ class Solution {
     Map<String, Integer> map = new HashMap<>();
+    Map<Integer, Integer> count = new HashMap<>();
     List<TreeNode> result = new ArrayList<>();
+
+    int id = 1;
 
     public List<TreeNode> findDuplicateSubtrees(TreeNode root) {
         serialize(root);
         return result;
     }
 
-    private String serialize(TreeNode root) {
+    private int serialize(TreeNode root) {
         if (root == null) {
-            return "#";
+            return 0;
         }
 
-        String left = serialize(root.left);
-        String right = serialize(root.right);
+        int left = serialize(root.left);
+        int right = serialize(root.right);
 
         String key = root.val + "," + left + "," + right;
 
-        int count = map.getOrDefault(key, 0);
+        int currId = map.getOrDefault(key, 0);
 
-        if (count == 1) {
+        if (currId == 0) {
+            currId = id++;
+            map.put(key, currId);
+        }
+
+        int freq = count.getOrDefault(currId, 0) + 1;
+        count.put(currId, freq);
+
+        if (freq == 2) {
             result.add(root);
         }
 
-        map.put(key, count + 1);
-
-        return key;
+        return currId;
     }
 }
