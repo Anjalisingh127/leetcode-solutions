@@ -5,12 +5,12 @@ class Solution {
         int[] dist = new int[n];
 
         Arrays.fill(dist, Integer.MAX_VALUE);
-
         dist[src] = 0;
 
         for (int i = 0; i <= k; i++) {
 
             int[] temp = dist.clone();
+            boolean updated = false;
 
             for (int[] flight : flights) {
 
@@ -18,13 +18,16 @@ class Solution {
                 int v = flight[1];
                 int price = flight[2];
 
-                if (dist[u] != Integer.MAX_VALUE) {
+                if (dist[u] != Integer.MAX_VALUE &&
+                    dist[u] + price < temp[v]) {
 
-                    temp[v] = Math.min(
-                        temp[v],
-                        dist[u] + price
-                    );
+                    temp[v] = dist[u] + price;
+                    updated = true;
                 }
+            }
+
+            if (!updated) {
+                break;
             }
 
             dist = temp;
