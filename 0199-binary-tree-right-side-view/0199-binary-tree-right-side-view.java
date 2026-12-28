@@ -13,7 +13,8 @@
  *     }
  * }
  */
-class Solution {
+
+ class Solution {
     public List<Integer> rightSideView(TreeNode root) {
 
         List<Integer> result = new ArrayList<>();
@@ -29,13 +30,13 @@ class Solution {
 
             int size = queue.size();
 
-            List<Integer> level = new ArrayList<>();
-
             for (int i = 0; i < size; i++) {
 
                 TreeNode node = queue.poll();
 
-                level.add(node.val);
+                if (i == size - 1) {
+                    result.add(node.val);
+                }
 
                 if (node.left != null) {
                     queue.offer(node.left);
@@ -45,8 +46,6 @@ class Solution {
                     queue.offer(node.right);
                 }
             }
-
-            result.add(level.get(level.size() - 1));
         }
 
         return result;
