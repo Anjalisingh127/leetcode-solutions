@@ -407,6 +407,7 @@ leetcode-solutions/
 | [0397-integer-replacement](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1130-minimum-cost-tree-from-leaf-values/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -438,6 +439,7 @@ leetcode-solutions/
 | [0659-split-array-into-consecutive-subsequences](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0659-split-array-into-consecutive-subsequences/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0912-sort-an-array](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
@@ -650,6 +652,7 @@ leetcode-solutions/
 | [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0652-find-duplicate-subtrees/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -897,14 +900,20 @@ leetcode-solutions/
 | [0199-binary-tree-right-side-view](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 <!---LeetCode Topics End-->
