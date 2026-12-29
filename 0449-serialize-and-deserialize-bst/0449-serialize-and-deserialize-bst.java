@@ -8,6 +8,7 @@
  * }
  */
 
+
 public class Codec {
 
     // Encodes a tree to a single string.
@@ -34,7 +35,7 @@ public class Codec {
     // Decodes your encoded data to tree.
     public TreeNode deserialize(String data) {
 
-        if (data.isEmpty()) {
+        if (data == null || data.isEmpty()) {
             return null;
         }
 
