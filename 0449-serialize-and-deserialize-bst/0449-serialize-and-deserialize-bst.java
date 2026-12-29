@@ -12,15 +12,16 @@ public class Codec {
 
     // Encodes a tree to a single string.
     public String serialize(TreeNode root) {
+
         StringBuilder sb = new StringBuilder();
         preorder(root, sb);
+
         return sb.toString();
     }
 
     private void preorder(TreeNode root, StringBuilder sb) {
 
         if (root == null) {
-            sb.append("#,");
             return;
         }
 
@@ -33,29 +34,40 @@ public class Codec {
     // Decodes your encoded data to tree.
     public TreeNode deserialize(String data) {
 
-        String[] nodes = data.split(",");
-        int[] index = {0};
-
-        return buildTree(nodes, index);
-    }
-
-    private TreeNode buildTree(String[] nodes, int[] index) {
-
-        String value = nodes[index[0]++];
-
-        if (value.equals("#")) {
+        if (data.isEmpty()) {
             return null;
         }
 
-        TreeNode root = new TreeNode(Integer.parseInt(value));
+        String[] values = data.split(",");
+        int[] index = {0};
 
-        root.left = buildTree(nodes, index);
-        root.right = buildTree(nodes, index);
+        return buildTree(values, index,
+                         Long.MIN_VALUE, Long.MAX_VALUE);
+    }
+
+    private TreeNode buildTree(String[] values, int[] index,
+                               long min, long max) {
+
+        if (index[0] >= values.length) {
+            return null;
+        }
+
+        int val = Integer.parseInt(values[index[0]]);
+
+        if (val <= min || val >= max) {
+            return null;
+        }
+
+        index[0]++;
+
+        TreeNode root = new TreeNode(val);
+
+        root.left = buildTree(values, index, min, val);
+        root.right = buildTree(values, index, val, max);
 
         return root;
     }
 }
-
 
 // Your Codec object will be instantiated and called as such:
 // Codec ser = new Codec();
