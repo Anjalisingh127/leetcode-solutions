@@ -14,19 +14,17 @@
  * }
  */
 
+
 class Solution {
+
     public List<List<String>> printTree(TreeNode root) {
-
-        List<List<String>> result = new ArrayList<>();
-
-        if (root == null) {
-            return result;
-        }
 
         int height = getHeight(root);
 
         int rows = height + 1;
-        int cols = (int) Math.pow(2, rows) - 1;
+        int cols = (1 << rows) - 1;
+
+        List<List<String>> result = new ArrayList<>();
 
         for (int i = 0; i < rows; i++) {
 
@@ -39,34 +37,7 @@ class Solution {
             result.add(row);
         }
 
-        Queue<Object[]> queue = new LinkedList<>();
-
-        queue.offer(new Object[]{root, 0, (cols - 1) / 2});
-
-        while (!queue.isEmpty()) {
-
-            Object[] current = queue.poll();
-
-            TreeNode node = (TreeNode) current[0];
-            int r = (int) current[1];
-            int c = (int) current[2];
-
-            result.get(r).set(c, String.valueOf(node.val));
-
-            int offset = (int) Math.pow(2, height - r - 1);
-
-            if (node.left != null) {
-                queue.offer(new Object[]{
-                    node.left, r + 1, c - offset
-                });
-            }
-
-            if (node.right != null) {
-                queue.offer(new Object[]{
-                    node.right, r + 1, c + offset
-                });
-            }
-        }
+        fill(root, result, 0, 0, cols - 1);
 
         return result;
     }
@@ -81,5 +52,22 @@ class Solution {
             getHeight(root.left),
             getHeight(root.right)
         );
+    }
+
+    private void fill(TreeNode root,
+                      List<List<String>> result,
+                      int row, int left, int right) {
+
+        if (root == null) {
+            return;
+        }
+
+        int mid = (left + right) / 2;
+
+        result.get(row).set(mid, String.valueOf(root.val));
+
+        fill(root.left, result, row + 1, left, mid - 1);
+
+        fill(root.right, result, row + 1, mid + 1, right);
     }
 }
