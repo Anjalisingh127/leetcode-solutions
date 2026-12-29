@@ -14,12 +14,11 @@
  * }
  */
 
-
 class Solution {
 
     public List<List<String>> printTree(TreeNode root) {
 
-        int height = getHeight(root);
+        int height = height(root);
 
         int rows = height + 1;
         int cols = (1 << rows) - 1;
@@ -27,14 +26,9 @@ class Solution {
         List<List<String>> result = new ArrayList<>();
 
         for (int i = 0; i < rows; i++) {
-
-            List<String> row = new ArrayList<>();
-
-            for (int j = 0; j < cols; j++) {
-                row.add("");
-            }
-
-            result.add(row);
+            result.add(new ArrayList<>(
+                Collections.nCopies(cols, "")
+            ));
         }
 
         fill(root, result, 0, 0, cols - 1);
@@ -42,15 +36,15 @@ class Solution {
         return result;
     }
 
-    private int getHeight(TreeNode root) {
+    private int height(TreeNode root) {
 
         if (root == null) {
             return -1;
         }
 
         return 1 + Math.max(
-            getHeight(root.left),
-            getHeight(root.right)
+            height(root.left),
+            height(root.right)
         );
     }
 
@@ -62,7 +56,7 @@ class Solution {
             return;
         }
 
-        int mid = (left + right) / 2;
+        int mid = left + (right - left) / 2;
 
         result.get(row).set(mid, String.valueOf(root.val));
 
