@@ -11,50 +11,19 @@
 class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
 
-        List<TreeNode> pathP = new ArrayList<>();
-        List<TreeNode> pathQ = new ArrayList<>();
+        while (root != null) {
 
-        findPath(root, p, pathP);
-        findPath(root, q, pathQ);
-
-        TreeNode lca = null;
-
-        int i = 0;
-
-        while (i < pathP.size() && i < pathQ.size()) {
-
-            if (pathP.get(i) == pathQ.get(i)) {
-                lca = pathP.get(i);
-            } else {
-                break;
+            if (p.val < root.val && q.val < root.val) {
+                root = root.left;
             }
-
-            i++;
+            else if (p.val > root.val && q.val > root.val) {
+                root = root.right;
+            }
+            else {
+                return root;
+            }
         }
 
-        return lca;
-    }
-
-    private boolean findPath(TreeNode root, TreeNode target,
-                             List<TreeNode> path) {
-
-        if (root == null) {
-            return false;
-        }
-
-        path.add(root);
-
-        if (root == target) {
-            return true;
-        }
-
-        if (findPath(root.left, target, path) ||
-            findPath(root.right, target, path)) {
-            return true;
-        }
-
-        path.remove(path.size() - 1);
-
-        return false;
+        return null;
     }
 }
