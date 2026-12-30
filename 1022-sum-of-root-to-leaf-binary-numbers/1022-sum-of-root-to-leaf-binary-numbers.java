@@ -13,6 +13,7 @@
  *     }
  * }
  */
+
 class Solution {
     public int sumRootToLeaf(TreeNode root) {
         return dfs(root, 0);
@@ -23,7 +24,7 @@ class Solution {
             return 0;
         }
 
-        num = num * 2 + node.val;
+        num = (num << 1) | node.val;
 
         if (node.left == null && node.right == null) {
             return num;
