@@ -630,6 +630,7 @@ leetcode-solutions/
 | [0199-binary-tree-right-side-view](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0652-find-duplicate-subtrees/) | Medium |
@@ -654,6 +655,7 @@ leetcode-solutions/
 | [0199-binary-tree-right-side-view](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0310-minimum-height-trees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0310-minimum-height-trees/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
@@ -685,6 +687,7 @@ leetcode-solutions/
 | [0199-binary-tree-right-side-view](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0652-find-duplicate-subtrees/) | Medium |
@@ -796,6 +799,7 @@ leetcode-solutions/
 | [0099-recover-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1382-balance-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -930,4 +934,12 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Anjalisingh127/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 <!---LeetCode Topics End-->
