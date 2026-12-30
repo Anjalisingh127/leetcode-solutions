@@ -15,20 +15,20 @@
  */
 class Solution {
     public int sumRootToLeaf(TreeNode root) {
-        return dfs(root, "");
+        return dfs(root, 0);
     }
 
-    private int dfs(TreeNode node, String path) {
+    private int dfs(TreeNode node, int num) {
         if (node == null) {
             return 0;
         }
 
-        path += node.val;
+        num = num * 2 + node.val;
 
         if (node.left == null && node.right == null) {
-            return Integer.parseInt(path, 2);
+            return num;
         }
 
-        return dfs(node.left, path) + dfs(node.right, path);
+        return dfs(node.left, num) + dfs(node.right, num);
     }
 }
