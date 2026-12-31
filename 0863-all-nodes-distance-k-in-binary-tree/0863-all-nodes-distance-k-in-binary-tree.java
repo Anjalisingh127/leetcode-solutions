@@ -7,81 +7,69 @@
  *     TreeNode(int x) { val = x; }
  * }
  */
-class Solution {
+ 
+ class Solution {
+
+    List<Integer> result = new ArrayList<>();
 
     public List<Integer> distanceK(TreeNode root, TreeNode target, int k) {
 
-        List<Integer> result = new ArrayList<>();
-
-        if (root == null) {
-            return result;
-        }
-
-        Map<TreeNode, TreeNode> parent = new HashMap<>();
-
-        buildParent(root, null, parent);
-
-        Queue<TreeNode> queue = new LinkedList<>();
-        Set<TreeNode> visited = new HashSet<>();
-
-        queue.offer(target);
-        visited.add(target);
-
-        int distance = 0;
-
-        while (!queue.isEmpty()) {
-
-            int size = queue.size();
-
-            if (distance == k) {
-                break;
-            }
-
-            for (int i = 0; i < size; i++) {
-
-                TreeNode node = queue.poll();
-
-                if (node.left != null && !visited.contains(node.left)) {
-                    queue.offer(node.left);
-                    visited.add(node.left);
-                }
-
-                if (node.right != null && !visited.contains(node.right)) {
-                    queue.offer(node.right);
-                    visited.add(node.right);
-                }
-
-                TreeNode p = parent.get(node);
-
-                if (p != null && !visited.contains(p)) {
-                    queue.offer(p);
-                    visited.add(p);
-                }
-            }
-
-            distance++;
-        }
-
-        while (!queue.isEmpty()) {
-            result.add(queue.poll().val);
-        }
-
+        dfs(root, target, k);
         return result;
     }
 
-    private void buildParent(
-        TreeNode node,
-        TreeNode par,
-        Map<TreeNode, TreeNode> parent
-    ) {
+    private int dfs(TreeNode node, TreeNode target, int k) {
 
         if (node == null) {
+            return -1;
+        }
+
+        if (node == target) {
+            collect(node, k);
+            return 0;
+        }
+
+        int left = dfs(node.left, target, k);
+
+        if (left != -1) {
+
+            if (left + 1 == k) {
+                result.add(node.val);
+            } else {
+                collect(node.right, k - left - 2);
+            }
+
+            return left + 1;
+        }
+
+        int right = dfs(node.right, target, k);
+
+        if (right != -1) {
+
+            if (right + 1 == k) {
+                result.add(node.val);
+            } else {
+                collect(node.left, k - right - 2);
+            }
+
+            return right + 1;
+        }
+
+        return -1;
+    }
+
+    private void collect(TreeNode node, int k) {
+
+        if (node == null || k < 0) {
             return;
         }
 
-        parent.put(node, par);
+        if (k == 0) {
+            result.add(node.val);
+            return;
+        }
 
-        buildParent(node.left, node, parent);
-        buildParent(node.right, node, parent);
+        collect(node.left, k - 1);
+        collect(node.right, k - 1);
     }
 }
