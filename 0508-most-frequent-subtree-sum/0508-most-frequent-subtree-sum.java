@@ -16,7 +16,7 @@
  
  class Solution {
 
-    Map<Integer, Integer> map = new HashMap<>();
+    Map<Integer, Integer> freq = new HashMap<>();
     int maxFreq = 0;
 
     public int[] findFrequentTreeSum(TreeNode root) {
@@ -25,41 +25,33 @@
             return new int[0];
         }
 
-        calculate(root);
+        dfs(root);
 
-        List<Integer> result = new ArrayList<>();
+        int[] ans = new int[freq.size()];
+        int index = 0;
 
-        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
-
+        for (Map.Entry<Integer, Integer> entry : freq.entrySet()) {
             if (entry.getValue() == maxFreq) {
-                result.add(entry.getKey());
+                ans[index++] = entry.getKey();
             }
         }
 
-        int[] ans = new int[result.size()];
-
-        for (int i = 0; i < result.size(); i++) {
-            ans[i] = result.get(i);
-        }
-
-        return ans;
+        return Arrays.copyOf(ans, index);
     }
 
-    private int calculate(TreeNode node) {
+    private int dfs(TreeNode node) {
 
         if (node == null) {
             return 0;
         }
 
-        int sum = node.val
-                + calculate(node.left)
-                + calculate(node.right);
+        int sum = node.val + dfs(node.left) + dfs(node.right);
 
-        int freq = map.getOrDefault(sum, 0) + 1;
+        int count = freq.getOrDefault(sum, 0) + 1;
 
-        map.put(sum, freq);
+        freq.put(sum, count);
 
-        maxFreq = Math.max(maxFreq, freq);
+        maxFreq = Math.max(maxFreq, count);
 
         return sum;
     }
