@@ -13,9 +13,11 @@
  *     }
  * }
  */
-class Solution {
+ 
+ class Solution {
 
     Map<Integer, Integer> map = new HashMap<>();
+    int maxFreq = 0;
 
     public int[] findFrequentTreeSum(TreeNode root) {
 
@@ -25,15 +27,10 @@ class Solution {
 
         calculate(root);
 
-        int maxFreq = 0;
-
-        for (int freq : map.values()) {
-            maxFreq = Math.max(maxFreq, freq);
-        }
-
         List<Integer> result = new ArrayList<>();
 
         for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
+
             if (entry.getValue() == maxFreq) {
                 result.add(entry.getKey());
             }
@@ -58,7 +55,11 @@ class Solution {
                 + calculate(node.left)
                 + calculate(node.right);
 
-        map.put(sum, map.getOrDefault(sum, 0) + 1);
+        int freq = map.getOrDefault(sum, 0) + 1;
+
+        map.put(sum, freq);
+
+        maxFreq = Math.max(maxFreq, freq);
 
         return sum;
     }
